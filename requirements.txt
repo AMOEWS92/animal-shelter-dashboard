@@ -1,0 +1,9 @@
+pymongo
+pandas
+numpy
+matplotlib
+plotly
+dash==2.14.2
+jupyter-dash==0.4.2
+dash-leaflet==1.0.15
+ipykernel
