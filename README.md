@@ -20,6 +20,16 @@ animal records.
 - Reusable MongoDB CRUD module
 - Compound database indexing
 
+## Screenshots
+
+### Interactive Dashboard
+
+![Animal Shelter Dashboard](screenshots/dashboard.png)
+
+### Breed Distribution and Geographic Map
+
+![Breed Distribution and Map](screenshots/chart-and-map.png)
+
 ## Technologies
 
 - Python 3.11
